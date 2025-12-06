@@ -1,0 +1,1 @@
+# advent1 is in CLionProjects/usaco in cpp
